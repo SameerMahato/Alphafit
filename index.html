@@ -1,0 +1,297 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>AlphaFit Supplements – Unleash Your Strength</title>
+  <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+<!-- ===== NAVBAR ===== -->
+<nav class="navbar" id="navbar">
+  <div class="nav-container">
+    <a href="#" class="logo">
+      <span class="logo-alpha">ALPHA</span><span class="logo-fit">FIT</span>
+      <span class="logo-sub">SUPPLEMENTS</span>
+    </a>
+    <ul class="nav-links" id="navLinks">
+      <li><a href="#home">Home</a></li>
+      <li><a href="#products">Supplements</a></li>
+      <li><a href="#bestsellers">Best Sellers</a></li>
+      <li><a href="#categories">Categories</a></li>
+      <li><a href="#about">About</a></li>
+      <li><a href="#contact">Contact</a></li>
+    </ul>
+    <div class="nav-icons">
+      <button class="icon-btn" id="searchToggle" aria-label="Search"><i class="fas fa-search"></i></button>
+      <button class="icon-btn cart-btn" id="cartToggle" aria-label="Cart">
+        <i class="fas fa-shopping-cart"></i>
+        <span class="cart-count" id="cartCount">0</span>
+      </button>
+      <button class="icon-btn" aria-label="Login"><i class="fas fa-user"></i></button>
+      <button class="hamburger" id="hamburger" aria-label="Menu"><i class="fas fa-bars"></i></button>
+    </div>
+  </div>
+  <!-- Search Bar -->
+  <div class="search-bar" id="searchBar">
+    <div class="search-inner">
+      <input type="text" id="searchInput" placeholder="Search supplements..." />
+      <button id="searchBtn"><i class="fas fa-search"></i></button>
+    </div>
+  </div>
+</nav>
+
+<!-- ===== CART SIDEBAR ===== -->
+<div class="cart-overlay" id="cartOverlay"></div>
+<aside class="cart-sidebar" id="cartSidebar">
+  <div class="cart-header">
+    <h3>Your Cart</h3>
+    <button id="closeCart"><i class="fas fa-times"></i></button>
+  </div>
+  <div class="cart-items" id="cartItems">
+    <p class="empty-cart">Your cart is empty.</p>
+  </div>
+  <div class="cart-footer" id="cartFooter" style="display:none">
+    <div class="cart-total">Total: <span id="cartTotal">₹0</span></div>
+    <button class="btn-primary full-width">Checkout</button>
+  </div>
+</aside>
+
+<!-- ===== HERO ===== -->
+<section class="hero" id="home">
+  <div class="hero-overlay"></div>
+  <div class="hero-content">
+    <p class="hero-tag">🔥 #1 Sports Nutrition Brand</p>
+    <h1 class="hero-title">Unleash Your<br /><span>Strength</span> with<br />AlphaFit</h1>
+    <p class="hero-sub">High-performance sports nutrition designed for serious athletes. Fuel harder. Recover faster. Perform better.</p>
+    <div class="hero-btns">
+      <a href="#products" class="btn-primary">Shop Now</a>
+      <a href="#categories" class="btn-outline">View Products</a>
+    </div>
+    <div class="hero-stats">
+      <div class="stat"><span>50K+</span><p>Happy Athletes</p></div>
+      <div class="stat"><span>100%</span><p>Pure Ingredients</p></div>
+      <div class="stat"><span>30+</span><p>Products</p></div>
+    </div>
+  </div>
+  <div class="hero-scroll"><i class="fas fa-chevron-down"></i></div>
+</section>
+
+<!-- ===== TICKER ===== -->
+<div class="ticker-wrap">
+  <div class="ticker">
+    <span>FREE SHIPPING ON ORDERS ABOVE ₹999</span>
+    <span>⚡ USE CODE: ALPHA20 FOR 20% OFF</span>
+    <span>🏆 TRUSTED BY 50,000+ ATHLETES</span>
+    <span>🔥 NEW: PRE-WORKOUT BLAST LAUNCHED</span>
+    <span>FREE SHIPPING ON ORDERS ABOVE ₹999</span>
+    <span>⚡ USE CODE: ALPHA20 FOR 20% OFF</span>
+    <span>🏆 TRUSTED BY 50,000+ ATHLETES</span>
+    <span>🔥 NEW: PRE-WORKOUT BLAST LAUNCHED</span>
+  </div>
+</div>
+
+<!-- ===== CATEGORIES ===== -->
+<section class="section categories-section" id="categories">
+  <div class="container">
+    <div class="section-header">
+      <p class="section-tag">Browse By</p>
+      <h2 class="section-title">Product <span>Categories</span></h2>
+    </div>
+    <div class="categories-grid">
+      <a href="#products" class="cat-card" data-filter="protein">
+        <div class="cat-icon"><i class="fas fa-dumbbell"></i></div>
+        <h4>Protein Supplements</h4>
+        <p>Whey, Casein & Isolates</p>
+      </a>
+      <a href="#products" class="cat-card" data-filter="mass">
+        <div class="cat-icon"><i class="fas fa-weight-hanging"></i></div>
+        <h4>Mass Gainers</h4>
+        <p>Bulk up fast</p>
+      </a>
+      <a href="#products" class="cat-card" data-filter="preworkout">
+        <div class="cat-icon"><i class="fas fa-bolt"></i></div>
+        <h4>Pre-Workout</h4>
+        <p>Explosive energy</p>
+      </a>
+      <a href="#products" class="cat-card" data-filter="recovery">
+        <div class="cat-icon"><i class="fas fa-heartbeat"></i></div>
+        <h4>Recovery</h4>
+        <p>BCAAs & Glutamine</p>
+      </a>
+      <a href="#products" class="cat-card" data-filter="fatburner">
+        <div class="cat-icon"><i class="fas fa-fire"></i></div>
+        <h4>Fat Burners</h4>
+        <p>Lean & shredded</p>
+      </a>
+      <a href="#products" class="cat-card" data-filter="vitamins">
+        <div class="cat-icon"><i class="fas fa-capsules"></i></div>
+        <h4>Vitamins</h4>
+        <p>Daily essentials</p>
+      </a>
+    </div>
+  </div>
+</section>
+
+<!-- ===== FEATURED PRODUCTS ===== -->
+<section class="section products-section" id="products">
+  <div class="container">
+    <div class="section-header">
+      <p class="section-tag">Top Picks</p>
+      <h2 class="section-title">Featured <span>Products</span></h2>
+    </div>
+    <div class="filter-bar">
+      <button class="filter-btn active" data-filter="all">All</button>
+      <button class="filter-btn" data-filter="protein">Protein</button>
+      <button class="filter-btn" data-filter="mass">Mass Gainer</button>
+      <button class="filter-btn" data-filter="preworkout">Pre-Workout</button>
+      <button class="filter-btn" data-filter="recovery">Recovery</button>
+      <button class="filter-btn" data-filter="fatburner">Fat Burner</button>
+      <button class="filter-btn" data-filter="vitamins">Vitamins</button>
+    </div>
+    <div class="products-grid" id="productsGrid"></div>
+  </div>
+</section>
+
+<!-- ===== BEST SELLERS ===== -->
+<section class="section bestsellers-section" id="bestsellers">
+  <div class="container">
+    <div class="section-header">
+      <p class="section-tag">Most Popular</p>
+      <h2 class="section-title">Best <span>Sellers</span></h2>
+    </div>
+    <div class="slider-wrapper">
+      <button class="slider-btn prev" id="sliderPrev"><i class="fas fa-chevron-left"></i></button>
+      <div class="slider-track" id="sliderTrack"></div>
+      <button class="slider-btn next" id="sliderNext"><i class="fas fa-chevron-right"></i></button>
+    </div>
+    <div class="slider-dots" id="sliderDots"></div>
+  </div>
+</section>
+
+<!-- ===== BENEFITS ===== -->
+<section class="section benefits-section" id="about">
+  <div class="container">
+    <div class="section-header">
+      <p class="section-tag">Why AlphaFit</p>
+      <h2 class="section-title">Built for <span>Champions</span></h2>
+    </div>
+    <div class="benefits-grid">
+      <div class="benefit-card">
+        <div class="benefit-icon"><i class="fas fa-flask"></i></div>
+        <h3>Premium Quality Ingredients</h3>
+        <p>Every product is crafted with lab-tested, pharmaceutical-grade ingredients for maximum efficacy and safety.</p>
+      </div>
+      <div class="benefit-card">
+        <div class="benefit-icon"><i class="fas fa-trophy"></i></div>
+        <h3>Trusted by Athletes</h3>
+        <p>Over 50,000 athletes and fitness enthusiasts trust AlphaFit for their daily nutrition and performance goals.</p>
+      </div>
+      <div class="benefit-card">
+        <div class="benefit-icon"><i class="fas fa-bolt"></i></div>
+        <h3>Faster Muscle Recovery</h3>
+        <p>Our advanced formulas are designed to reduce soreness and accelerate recovery so you can train harder, every day.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== REVIEWS ===== -->
+<section class="section reviews-section">
+  <div class="container">
+    <div class="section-header">
+      <p class="section-tag">Real Results</p>
+      <h2 class="section-title">Customer <span>Reviews</span></h2>
+    </div>
+    <div class="reviews-grid" id="reviewsGrid"></div>
+  </div>
+</section>
+
+<!-- ===== NEWSLETTER ===== -->
+<section class="newsletter-section">
+  <div class="container">
+    <div class="newsletter-inner">
+      <div class="newsletter-text">
+        <h2>Get Fitness Tips & <span>Exclusive Deals</span></h2>
+        <p>Join 50,000+ athletes. Get weekly tips, new product alerts, and exclusive discount codes.</p>
+      </div>
+      <form class="newsletter-form" id="newsletterForm">
+        <input type="email" placeholder="Enter your email address" required />
+        <button type="submit" class="btn-primary">Subscribe</button>
+      </form>
+    </div>
+  </div>
+</section>
+
+<!-- ===== FOOTER ===== -->
+<footer class="footer" id="contact">
+  <div class="container">
+    <div class="footer-grid">
+      <div class="footer-brand">
+        <a href="#" class="logo">
+          <span class="logo-alpha">ALPHA</span><span class="logo-fit">FIT</span>
+          <span class="logo-sub">SUPPLEMENTS</span>
+        </a>
+        <p>Fueling champions since 2020. Premium sports nutrition for serious athletes who demand the best.</p>
+        <div class="social-links">
+          <a href="#" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+          <a href="#" aria-label="YouTube"><i class="fab fa-youtube"></i></a>
+          <a href="#" aria-label="Facebook"><i class="fab fa-facebook-f"></i></a>
+        </div>
+      </div>
+      <div class="footer-col">
+        <h4>Quick Links</h4>
+        <ul>
+          <li><a href="#home">Home</a></li>
+          <li><a href="#products">Supplements</a></li>
+          <li><a href="#bestsellers">Best Sellers</a></li>
+          <li><a href="#about">About Us</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4>Categories</h4>
+        <ul>
+          <li><a href="#categories">Protein Supplements</a></li>
+          <li><a href="#categories">Mass Gainers</a></li>
+          <li><a href="#categories">Pre-Workout</a></li>
+          <li><a href="#categories">Recovery</a></li>
+          <li><a href="#categories">Fat Burners</a></li>
+          <li><a href="#categories">Vitamins</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4>Customer Support</h4>
+        <ul>
+          <li><a href="#">FAQ</a></li>
+          <li><a href="#">Shipping Policy</a></li>
+          <li><a href="#">Return Policy</a></li>
+          <li><a href="#">Track Order</a></li>
+          <li><a href="#">Privacy Policy</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4>Contact Us</h4>
+        <ul class="contact-list">
+          <li><i class="fas fa-envelope"></i> support@alphafit.com</li>
+          <li><i class="fas fa-phone"></i> +91 9876543210</li>
+          <li><i class="fas fa-map-marker-alt"></i> New Delhi, India</li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p>© 2026 AlphaFit Supplements. All rights reserved.</p>
+      <p>Made with <i class="fas fa-heart" style="color:#f59e0b"></i> for athletes</p>
+    </div>
+  </div>
+</footer>
+
+<!-- Toast -->
+<div class="toast" id="toast"></div>
+
+<script src="app.js"></script>
+</body>
+</html>
